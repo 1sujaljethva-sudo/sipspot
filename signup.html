@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - SipSpot</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="video-wrap">
+      <video autoplay muted loop playsinline preload="auto" class="bg-video">
+        <source src="https://cdn.coverr.co/videos/coverr-coffee-shop-1012/1080p.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+
+    <header class="site-header auth-header">
+      <div class="brand">SipSpot</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Log In</a>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <section class="auth-card">
+        <div class="auth-copy">
+          <span class="eyebrow">Join the community</span>
+          <h1>Create your SipSpot account</h1>
+          <p>Sign up to save favorite cafes, get personalized recommendations, and explore premium coffee routes.</p>
+        </div>
+        <form id="signup-form" class="auth-form" action="#" method="post" onsubmit="event.preventDefault(); onAuthSuccess();">
+          <button type="button" class="button google-button" onclick="continueWithGoogle()">
+            <span class="google-icon">G</span>
+            Continue with Google
+          </button>
+          <div class="auth-divider">or</div>
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Alex Johnson" required />
+          </label>
+          <label>
+            Email address
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Choose a password" required />
+          </label>
+          <button type="submit" class="button primary">Sign Up</button>
+          <p class="auth-footer">
+            Already have an account? <a href="login.html">Log in</a>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer auth-footer-note">
+      <p>© 2026 SipSpot. Crafted for cafe lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
